@@ -1,7 +1,7 @@
 pipeline {
   agent any
   environment {
-    DOCKER_IMAGE = 'ramen/cloud-task3'
+    DOCKER_IMAGE = 'ramkhn26/cloud-cicd-task3'
   }
   stages {
     stage('Checkout') {
