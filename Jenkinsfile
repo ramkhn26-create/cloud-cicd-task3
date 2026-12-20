@@ -15,7 +15,7 @@ pipeline {
           mkdir -p reports
           cat << 'EOF' > reports/junit.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="AppTests" tests="1" failures="0">
+<testsuite name="AppTests" tests="1" failures="1">
   <testcase classname="HealthCheck" name="testStatusOk"/>
 </testsuite>
 EOF
