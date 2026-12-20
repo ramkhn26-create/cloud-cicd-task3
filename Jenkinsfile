@@ -16,7 +16,9 @@ pipeline {
           cat << 'EOF' > reports/junit.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuite name="AppTests" tests="1" failures="1">
-  <testcase classname="HealthCheck" name="testStatusOk"/>
+  <testcase classname="HealthCheck" name="testStatusOk">
+  <failure message="Intentional failure">Simulated test failure</failure>
+</testcase>
 </testsuite>
 EOF
         '''
